@@ -49,7 +49,9 @@ crumb exec -- "fix the failing test in crates/api"
 `--json` prints one JSON object and `--stream-json` prints one JSON event per
 line. `crumb exec --help` prints the usage line. See
 [Use it from other agents](../../README.md#use-it-from-other-agents) for the
-event types and for pointing a turn at another endpoint.
+event types and for pointing a turn at another endpoint, and
+[Environment variables](environment.md) for `CRUMB_EXEC_BASE_URL` and related
+settings.
 
 ## `crumb skill`
 
